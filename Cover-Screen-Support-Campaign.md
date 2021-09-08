@@ -24,7 +24,7 @@ They will also need to implement some minor detection of the current display. Th
     manager.registerDisplayListener(mDisplayListener, Handler(Looper.getMainLooper()))
 
 
-Display does not require "android.permission.DISABLE_KEYGUARD" because the lock screen remains enabled.
+Display over the lock screen does not require "android.permission.DISABLE_KEYGUARD" because the lock screen remains enabled.
 
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) {
         setShowWhenLocked(true)
